@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smoothies</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: Poppins, sans-serif; background: #fff0f6; text-align: center; }
+    header { background: #9c27b0; color: white; padding: 20px; font-size: 2rem; }
+    .menu-item { background: white; margin: 15px auto; padding: 15px; border-radius: 12px; width: 60%; box-shadow: 0 5px 12px rgba(0,0,0,0.1); transition: transform .3s; }
+    .menu-item:hover { transform: scale(1.05); }
+    button { background: #9c27b0; color: white; padding: 10px 15px; border: none; border-radius: 8px; cursor: pointer; }
+    button:hover { background: #7b1fa2; }
+    .cart-btn { margin-top: 20px; background: #4caf50; font-size: 1.2rem; padding: 12px 20px; border-radius: 10px; }
+    .cart-btn:hover { background: #388e3c; }
+  </style>
+</head>
+<body>
+  <header>🍓 Healthy Smoothies</header>
+  
+  <div class="menu-item"><h3>Strawberry Smoothie 🍓</h3><p>$4.99</p><button onclick="addToCart('Strawberry Smoothie', 4.99)">Add to Cart</button></div>
+  <div class="menu-item"><h3>Mango Smoothie 🥭</h3><p>$5.49</p><button onclick="addToCart('Mango Smoothie', 5.49)">Add to Cart</button></div>
+  <div class="menu-item"><h3>Banana Smoothie 🍌</h3><p>$4.49</p><button onclick="addToCart('Banana Smoothie', 4.49)">Add to Cart</button></div>
+  
+  <button class="cart-btn" onclick="window.location.href='cart.html'">🛒 View Cart</button>
+  <script src="script.js"></script>
+</body>
+</html>
